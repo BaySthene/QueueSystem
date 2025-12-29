@@ -1,6 +1,6 @@
 @RabbitMq.Api_HostAddress = http://localhost:5261
 
-GET {{RabbitMq.Api_HostAddress}}/weatherforecast/
+POST {{RabbitMq.Api_HostAddress}}/api/users
 Accept: application/json
 
 ###

@@ -2,7 +2,7 @@
 {
     public abstract record BaseEvent
     {
-        public Guid MessageId => Guid.NewGuid();
-        public DateTime Created => DateTime.UtcNow;
+        public static Guid MessageId => Guid.NewGuid();
+        public static DateTime Created => DateTime.UtcNow;
     }
 }
