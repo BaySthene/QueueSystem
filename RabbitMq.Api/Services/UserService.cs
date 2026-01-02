@@ -7,9 +7,13 @@ namespace QueueSystem.RabbitMq.Api.Services
     {
         public async Task CreateUser()
         {
+            foreach (var i in Enumerable.Range(1, 10).ToList())
+            {
+                await busService.PublishWithNoAck(new UserCreatedEvent(Guid.NewGuid(), $"BaySthene, Message: {i}", "muhammetkeskinxx@gmail.com",
+                    "555 555 55 55"));
+            }
 
-            await busService.Publish(new UserCreatedEvent(Guid.NewGuid(), "BaySthene", "muhammetkeskinxx@gmail.com",
-                "555 555 55 55"));
+           
 
         }
     }

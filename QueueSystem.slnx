@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="QueueSystem.AppHost/QueueSystem.AppHost.csproj" Id="a83169d4-0908-40ad-b992-7141f3abb341" />
+  <Project Path="QueueSystem.ServiceDefaults/QueueSystem.ServiceDefaults.csproj" />
+  <Project Path="QueueSystem.WorkerService1/QueueSystem.WorkerService1.csproj" />
   <Project Path="RabbitMq.Api/QueueSystem.RabbitMq.Api.csproj" />
   <Project Path="RabbitMq.Bus.Shared/QueueSystem.Bus.Shared.csproj" />
 </Solution>
